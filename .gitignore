@@ -1,0 +1,8 @@
+.env/
+venv/
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+.aws-sam/
+samconfig.toml
+__pycache__/
